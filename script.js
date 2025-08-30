@@ -14,8 +14,9 @@ function createTaskElement(taskText) {
 
 
     deleteBtn.addEventListener("click", () => {
-
+     
         listElement.remove()
+        saveTasks()
 
     })
 
